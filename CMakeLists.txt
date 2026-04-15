@@ -5,7 +5,7 @@ add_subdirectory(tools)
 set(LLVM_MOS_PLATFORM rp6502)
 find_package(llvm-mos-sdk REQUIRED)
 
-project(RPStarHopper C CXX ASM)
+project(RPStarHopper LANGUAGES C CXX ASM)
 
 add_executable(RPStarHopper)
 
